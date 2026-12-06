@@ -4,7 +4,7 @@
 
 Развиваю и обслуживаю Linux-инфраструктуру, автоматизирую поставку приложений и создаю ПО для бизнес-процессов. Также работаю с администрированием Windows и настольными приложениями.
 
-[English](README.md) · [Портфолио проектов](https://github.com/AVDEOA/engineering-portfolio)
+[English](README.md) · [Портфолио проектов](https://github.com/AVDEOA/engineering-portfolio) · [Обсуждения](https://github.com/AVDEOA/engineering-portfolio/discussions)
 
 ## Направления работы
 
