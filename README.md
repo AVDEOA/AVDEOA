@@ -4,7 +4,7 @@
 
 I build and run Linux infrastructure, automate application delivery, and develop software for business workflows. I also work with Windows administration and desktop tools.
 
-[Русская версия](README.ru.md) · [Project portfolio — in Russian](https://github.com/AVDEOA/engineering-portfolio) · [Discussions](https://github.com/AVDEOA/engineering-portfolio/discussions)
+[Русская версия](README.ru.md) · [Project portfolio](https://github.com/AVDEOA/engineering-portfolio/blob/main/README.en.md) · [Discussions](https://github.com/AVDEOA/engineering-portfolio/discussions)
 
 ## Areas of work
 
@@ -16,9 +16,9 @@ I build and run Linux infrastructure, automate application delivery, and develop
 
 | Project | Focus |
 | --- | --- |
-| [Hashiv](https://github.com/AVDEOA/engineering-portfolio/blob/main/cases/hashiv.md) | Business accounting application for Armenia; development environment and CI/CD |
-| [OrgCanvas](https://github.com/AVDEOA/engineering-portfolio/blob/main/cases/orgcanvas-adaptive.md) | Application optimization, security checks, builds, and Kubernetes deployment |
-| [WindowsRealtimeMonitor](https://github.com/AVDEOA/engineering-portfolio/blob/main/cases/windows-realtime-monitor.md) | Windows monitoring prototype with an agent and a desktop dashboard |
+| [Hashiv](https://github.com/AVDEOA/engineering-portfolio/blob/main/cases/hashiv.en.md) | Business accounting application for Armenia; development environment and CI/CD |
+| [OrgCanvas](https://github.com/AVDEOA/engineering-portfolio/blob/main/cases/orgcanvas-adaptive.en.md) | Application optimization, security checks, builds, and Kubernetes deployment |
+| [WindowsRealtimeMonitor](https://github.com/AVDEOA/engineering-portfolio/blob/main/cases/windows-realtime-monitor.en.md) | Windows monitoring prototype with an agent and a desktop dashboard |
 
 I focus on repeatable deployments, isolated test environments, and practical operating documentation. Product source code is private; selected projects and technical decisions are described in the portfolio.
 
