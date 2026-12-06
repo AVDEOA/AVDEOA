@@ -4,7 +4,7 @@
 
 I build and run Linux infrastructure, automate application delivery, and develop software for business workflows. I also work with Windows administration and desktop tools.
 
-[Русская версия](README.ru.md) · [Project portfolio — in Russian](https://github.com/AVDEOA/engineering-portfolio)
+[Русская версия](README.ru.md) · [Project portfolio — in Russian](https://github.com/AVDEOA/engineering-portfolio) · [Discussions](https://github.com/AVDEOA/engineering-portfolio/discussions)
 
 ## Areas of work
 
